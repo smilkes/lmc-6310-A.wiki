@@ -4,6 +4,8 @@ Besides direct scripting with variables and macros, you can create custom Javasc
 
 Here are some resources we will use and others you can check on your own!
 
+*Remember every story format has different scripting. We recommend using Sugarcube.*
+
 ## Using Macros
 https://www.youtube.com/watch?v=Uh9RsZjhFNc
 
