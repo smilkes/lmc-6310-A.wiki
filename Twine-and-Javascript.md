@@ -2,17 +2,21 @@
 
 Besides direct scripting with variables and macros, you can create custom Javascript to include in your stories. We will review some basic conditionals, Javascript functionalities and have you explore other themes like JQuery. 
 
+Here are some resources we will use and others you can check on your own!
+
 ## Using Macros
 https://www.youtube.com/watch?v=Uh9RsZjhFNc
 
 ## Globals
 http://twinery.org/questions/61164/how-use-java-script-functions-with-sugarcube-twine-sugarcube
+
 ### window objects
 https://www.w3schools.com/jsref/obj_window.asp
 
-## alerts
+## Alerts
 https://www.youtube.com/watch?time_continue=94&v=JjRoHAO6nAQ&feature=emb_logo
-## arrays
+
+## Arrays
 https://www.youtube.com/watch?v=ZmXULJQh5QI
 
 #JQuery
