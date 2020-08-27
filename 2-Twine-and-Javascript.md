@@ -9,9 +9,12 @@ _Remember every story format has different scripting. We recommend using **Sugar
 ***
 
 ## Procedural Generation
+### example
+http://videlaisstudios.info/teaching/2018/proceduraltwine/ProceduralGenerationPassagesJavaScript.html
+### video tutorial
 https://www.youtube.com/watch?v=Uh9RsZjhFNc
-
-https://www.youtube.com/watch?time_continue=94&v=JjRoHAO6nAQ&feature=emb_logo
+### written proof
+http://videlaisstudios.info/teaching/2018/proceduraltwine/ProceduralGenerationPassagesJavaScript_Proof.html
 
 ## Globals
 http://twinery.org/questions/61164/how-use-java-script-functions-with-sugarcube-twine-sugarcube
