@@ -21,6 +21,6 @@ https://www.youtube.com/watch?time_continue=94&v=JjRoHAO6nAQ&feature=emb_logo
 ## Arrays
 https://www.youtube.com/watch?v=ZmXULJQh5QI
 
-#JQuery
+## JQuery
 http://codeliberation.org/CLF-slides/Classes_and_Workshops/HTML5_and_JavaScript/2014_Web_Storytelling/1b_Twine_JavaScript.pdf
 
