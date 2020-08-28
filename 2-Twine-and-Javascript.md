@@ -6,6 +6,8 @@ Here are some resources we will use and others you can check on your own!
 
 _Remember every story format has different scripting. We recommend using **Sugarcube**._
 
+
+https://docs.google.com/presentation/d/1-3G8fzIt9ja7VDlaFgE24f8JefcX2pcztpC6zPD_AQo/edit#slide=id.g9321179bf7_1_112
 ***
 ## more Macros
 https://twinery.org/wiki/script
