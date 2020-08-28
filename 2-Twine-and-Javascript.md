@@ -7,6 +7,10 @@ Here are some resources we will use and others you can check on your own!
 _Remember every story format has different scripting. We recommend using **Sugarcube**._
 
 ***
+## more Macros
+https://twinery.org/wiki/script
+
+https://twinelab.net/custom-macros-for-sugarcube-2/#/
 
 ## Procedural Generation
 ### example
