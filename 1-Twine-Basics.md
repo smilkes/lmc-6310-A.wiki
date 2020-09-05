@@ -18,6 +18,7 @@ http://www.motoslave.net/sugarcube/2/docs/#guide-code-updates
 
 ## For those who like written Tutorials
 http://catn.decontextualize.com/twine/
+
 http://www.adamhammond.com/twineguide/
 
 ## For those who prefer videos
