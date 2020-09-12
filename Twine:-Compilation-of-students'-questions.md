@@ -2,7 +2,7 @@
 
 The best option is to use CSS. You can use the blurr() function. Read more about it here: https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/blur
 
-More information in animations using CSS:https://www.w3schools.com/css/css3_animations.asp
+More information about animations using CSS:https://www.w3schools.com/css/css3_animations.asp
 
 ***
 # How can I alter the text of a passage with a list?
