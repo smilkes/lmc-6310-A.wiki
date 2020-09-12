@@ -14,11 +14,12 @@ Then call the `$furniture` value for a random pick from your list
 There are other ways of doing this with arrays!
 
 ***
-# How do I select a single passage to apply styling to it only?
+# How do I select a single passage and apply styling to it only?
 
-There are specific selectors for passages on Sugarcubr. From the documentation:
+There are specific selectors for passages on Sugarcube. From the documentation:
+
 _Passage Names
-Passage names have passage- prepended to their converted forms and are converted both into IDs and classes depending on how the passage is used—an ID for the active passage, classes for included (via <<include>>) passages.
+Passage names have passage- prepended to their converted forms and are converted both into IDs and classes depending on how the passage is used—an ID for the active passage, classes for included (via <<include>>) passages._
 
 For example, if the passage name was Gone fishin', then:
 
@@ -29,3 +30,4 @@ Read more at the documentation
 http://www.motoslave.net/sugarcu:be/2/docs/#css
 
 ***
+#
