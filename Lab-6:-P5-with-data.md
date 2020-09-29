@@ -14,7 +14,7 @@ https://www.youtube.com/watch?v=Yw4zElCBjSs
 https://p5js.org/examples/input-keyboard.html
 
 * On Mobile (only on your phone)
-### Accelerometer
+1. Accelerometer
 
 https://editor.p5js.org/shiffman/sketches/BJxoCbdxx
 
@@ -22,6 +22,6 @@ or
 
 https://editor.p5js.org/nick7z/sketches/CMn8f6B_E
 
-### Touch 
+2. Touch 
 
 https://editor.p5js.org/bengrosser/sketches/GYPSrhPZe
