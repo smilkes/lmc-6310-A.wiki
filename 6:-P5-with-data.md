@@ -47,6 +47,8 @@ We will first start with a **basic overview of the JSON format** and how to load
 3. Code along. We will make a very simple demonstration that will cover basic interactive querying. 
 
 **Most of the examples are based on the coding train. It's fun and approachable. It's worth your time especially if you're in DM**
+The coding train's Json+ API videos start here https://www.youtube.com/watch?v=rJaXOFfwGVw&vl=en
+The stuff we are doing are many of these videos compressed for time.
 
 ## Working on your browser has some advantages, like using a prettier code editor and mixing in regular Javascript, using bigger libraries that require download, etc. But you will need to run a local server.
 
