@@ -30,6 +30,9 @@ https://editor.p5js.org/bengrosser/sketches/GYPSrhPZe
 
 API stands for Application Programming Interface. It's an intermediary program that allows you to request data offered by someone else's servers. If you want to learn more about APIs you can read this: https://www.freecodecamp.org/news/what-is-an-api-in-english-please-b880a3214a82/
 
+Places to find APIs:
+https://github.com/public-apis/public-apis
+
 With P5 you can query data in various formats. We will focus on JSON. You could work with CSV data easily as well, but we will not cover this in class.
 We will first start with a **basic overview of the JSON format** and how to load it on P5. 
 
