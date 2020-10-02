@@ -25,3 +25,37 @@ https://editor.p5js.org/nick7z/sketches/CMn8f6B_E
 2. Touch 
 
 https://editor.p5js.org/bengrosser/sketches/GYPSrhPZe
+
+## API data
+
+API stands for Application Programming Interface. It's an intermediary program that allows you to request data offered by someone else's servers. If you want to learn more about APIs you can read this: https://www.freecodecamp.org/news/what-is-an-api-in-english-please-b880a3214a82/
+
+With P5 you can query data in various formats. We will focus on JSON. You could work with CSV data easily as well, but we will not cover this in class.
+We will first start with a **basic overview of the JSON format** and how to load it on P5. 
+
+**Follow along here** https://github.com/dariusk/corpora/tree/master/data
+
+1. We grabbed a bird database from https://github.com/dariusk/corpora/tree/master/data
+2. We added it to a file in our p5 editor sketch as 'birds.json'
+3. We use the loadJSON() in a variable to load data synchronously. Asynchronous interaction will be slightly different.
+4. We can use this data to visualize whatever we care about in this dataset. 
+
+**Now for working with an API asynchronously** 
+
+1. Find an API you want to grad data from. You'll need to google them and get familiar with their documentation. 
+2. Most APIs will require you to register for a key. Find one that offers free access. I'll demonstrate using this one https://www.weatherbit.io/api/weather-current
+3. Code along. We will make a very simple demonstration that will cover basic interactive querying. 
+
+**Most of the examples are based on the coding train. It's fun and approachable. It's worth your time especially if you're in DM**
+
+## Working on your browser has some advantages, like using a prettier code editor and mixing in regular Javascript, using bigger libraries that require download, etc. But you will need to run a local server.
+
+This means you will run python from your terminal and open a server in your local host. Troubleshooting this individually would be onerous online, so I count on you checking out this tutorial https://www.youtube.com/watch?v=UCHzlUiDD10 or google how to do it on windows machines if you are set on it. It should not be too hard if you have  some familiarity with python and the terminal. Otherwise I would recommend you to stick to the P5 editor.
+ 
+
+
+
+
+
+
+
