@@ -33,7 +33,7 @@ API stands for Application Programming Interface. It's an intermediary program t
 With P5 you can query data in various formats. We will focus on JSON. You could work with CSV data easily as well, but we will not cover this in class.
 We will first start with a **basic overview of the JSON format** and how to load it on P5. 
 
-**Follow along here** https://github.com/dariusk/corpora/tree/master/data
+**Follow along here** https://editor.p5js.org/smilkes3/sketches/cvednjjxG
 
 1. We grabbed a bird database from https://github.com/dariusk/corpora/tree/master/data
 2. We added it to a file in our p5 editor sketch as 'birds.json'
