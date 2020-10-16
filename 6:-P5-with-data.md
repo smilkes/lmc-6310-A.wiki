@@ -1,6 +1,14 @@
 # Using Data :)
 You can use data differently to create a generative interactive piece. We will explore two possibilities, and will point to a third way if time permits. 
 
+Here are useful P5 resources for program flow and interactivity
+
+1. Program flow
+https://p5js.org/learn/program-flow.html
+
+2. Mouse interactivity
+https://p5js.org/learn/interactivity.html
+
 ## User Input
 From examples in the previous lab, we saw ways in which the user's input could directly modify the effects displayed: in the spirograph, pressing space would activate the tracing of the circles; in some of your examples, the user's click or mouse position would determine colors, movements and shapes. For your final project you could make a more complex and interactive version including these examples. 
 
