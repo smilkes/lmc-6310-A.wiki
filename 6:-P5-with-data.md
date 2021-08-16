@@ -65,7 +65,7 @@ Another example using The New York Times API https://www.youtube.com/watch?v=UCH
 
 And GIPHY https://www.youtube.com/watch?v=RPz75gcHj18
 
-## Working on your browser has some advantages, like using a prettier code editor and mixing in regular Javascript, using bigger libraries that require download, etc. But you will need to run a local server.
+## Working on your local machine as opposed to the P5 editor has some advantages, like using a prettier code editor and mixing in regular Javascript, using bigger libraries that require download, etc. But you will need to run a local server.
 
 This means you will run python from your terminal and open a server in your local host. Troubleshooting this individually would be onerous online, so I count on you checking out this tutorial https://www.youtube.com/watch?v=UCHzlUiDD10 or google how to do it on windows machines if you are set on it. It should not be too hard if you have  some familiarity with python and the terminal. Otherwise I would recommend you to stick to the P5 editor.
  
